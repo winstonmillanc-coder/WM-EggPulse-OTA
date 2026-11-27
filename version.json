@@ -1,8 +1,1 @@
-﻿{
-    "version":  "1.8.41",
-    "sha256":  "021F3C1A527C19D79EF1E190E59C72B09B41AD10EFF3136555FC3B96A0A5C966",
-    "notes":  "Control de incubacion activa para registrar muestras en microSD solo durante incubaciones y nuevo comando SD_CLEAR para limpiar historial V3 preservando sample_id.",
-    "mandatory":  false,
-    "url":  "https://raw.githubusercontent.com/winstonmillanc-coder/WM-EggPulse-OTA/main/eggpulse_ota_test_1.8.41_INCUBATION_SD_CLEAR.bin",
-    "file":  "eggpulse_ota_test_1.8.41_INCUBATION_SD_CLEAR.bin"
-}
+﻿{"version":"1.8.42","sha256":"2A21D0B919FE66DA5895A28F9012817819BCEF1B4418C8550EE24824ECDCEF37","notes":"Cloud OTA seguro con comandos firmados RSA-PSS, validacion de SHA256 del firmware descargado, ACK de estados OTA y compatibilidad con OTA LAN/USB existente.","mandatory":false,"url":"https://raw.githubusercontent.com/winstonmillanc-coder/WM-EggPulse-OTA/main/eggpulse_ota_test_1.8.42_CLOUD_OTA.bin","file":"eggpulse_ota_test_1.8.42_CLOUD_OTA.bin"}
